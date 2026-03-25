@@ -1,0 +1,41 @@
+body{
+
+    background-color: rgb(190, 184, 175);
+    text-align: center;
+    font-family: Arial;
+}
+.container{
+    max-width: 500px;
+    width: 100%;
+    margin: auto;
+}
+h1{
+    color: rgb(94, 50, 10);
+}
+
+input{
+padding: 10px;
+border-radius: 10px;
+border-color: rgb(94, 50, 10);
+ background-color: rgb(206, 215, 223);
+}
+
+button{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(206, 215, 223);
+    border-color:rgb(94, 50, 10) ;
+}
+
+li{
+    margin: 10px;
+}
+img{
+    border-radius: 40px;
+    margin-top: 30px;
+}
+p{
+    padding: 15px;
+    background-color: rgb(94, 50, 10);
+    height: 25px;
+}
